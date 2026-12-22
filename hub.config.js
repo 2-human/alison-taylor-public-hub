@@ -1,6 +1,6 @@
 /* Alison Taylor staff hub (hub-chassis 1.6.0, key-gated). Identity, tokens, labels and the one ordered file list.
  * Navigation and words: data/core.js. Written from the shared core (core/): data/shared.js, core/*,
- * data/content.js and data/website.js. CRM records are read live from Firestore and never sit in the bundle. */
+ * data/content.js, data/website.js and data/topicmap.js. CRM records are read live from Firestore and never sit in the bundle. */
 window.HUB_CONFIG = {
   id: 'alison',
   title: 'Alison Taylor · Staff hub',
@@ -16,9 +16,9 @@ window.HUB_CONFIG = {
   storage: { prefix: 'alison-hub' },
   modules: ['tables'],
   gate: { scripts: ['firebase-config.js?v=c8a1e8ebb3', 'chassis/gate-store.js'], keyDoc: 'hubs/alison/meta/gate', roles: ['admin', 'team'] },
-  data: ['data/core.js', 'data/shared.js', 'data/content.js', 'data/website.js'],
+  data: ['data/core.js', 'data/shared.js', 'data/content.js', 'data/website.js', 'data/topicmap.js'],
   dataOptional: [],
-  views: ['core/topic-pages.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
+  views: ['core/topic-pages.js', 'core/topic-map.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
   labels: {
     /* the sign-in gate: the only words a signed-out visitor sees, so they live here, not in the bundle */
     gateTitle: 'Alison Taylor · Staff hub',
