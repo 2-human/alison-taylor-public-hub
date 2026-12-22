@@ -12,13 +12,13 @@ window.HUB_CONFIG = {
   brand: { name: 'Alison Taylor', sub: 'Staff hub' },
   tokens: { accent: '#125c75', accentSoft: '#e1edf1', bar: '#071a2f', onBar: '#eaf1f4', onBarMute: '#b3c5cf', barLine: '#0d2742', barCtl: '#0d2742', barHover: '#173653' },
   tokensDark: { accent: '#a9ccd8', accentSoft: '#17323e' },
-  skin: 'core/skin.css?v=8c95f071aa',
+  skin: 'core/skin.css?v=df0cc086a7',
   storage: { prefix: 'alison-hub' },
   modules: ['tables'],
   gate: { scripts: ['firebase-config.js?v=c8a1e8ebb3', 'chassis/gate-store.js'], keyDoc: 'hubs/alison/meta/gate', roles: ['admin', 'team'] },
   data: ['data/core.js', 'data/shared.js', 'data/content.js', 'data/website.js', 'data/topicmap.js', 'data/graph.js'],
   dataOptional: [],
-  views: ['core/topic-pages.js', 'core/topic-map.js', 'core/graph.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
+  views: ['core/topic-pages.js', 'core/topic-map.js', 'core/graph.js', 'core/teach.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
   labels: {
     /* the sign-in gate: the only words a signed-out visitor sees, so they live here, not in the bundle */
     gateTitle: 'Alison Taylor · Staff hub',
