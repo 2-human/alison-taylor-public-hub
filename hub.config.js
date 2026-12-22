@@ -1,6 +1,6 @@
 /* Alison Taylor staff hub (hub-chassis 1.6.0, key-gated). Identity, tokens, labels and the one ordered file list.
- * Navigation and words: data/core.js and data/crm.js. Generated: data/content.js and data/website.js
- * (tools/hub/build-data.mjs). CRM records are read live from Firestore and never sit in the bundle. */
+ * Navigation and words: data/core.js. Written from the shared core (core/): data/shared.js, core/*,
+ * data/content.js and data/website.js. CRM records are read live from Firestore and never sit in the bundle. */
 window.HUB_CONFIG = {
   id: 'alison',
   title: 'Alison Taylor · Staff hub',
@@ -12,13 +12,13 @@ window.HUB_CONFIG = {
   brand: { name: 'Alison Taylor', sub: 'Staff hub' },
   tokens: { accent: '#125c75', accentSoft: '#e1edf1', bar: '#071a2f', onBar: '#eaf1f4', onBarMute: '#b3c5cf', barLine: '#0d2742', barCtl: '#0d2742', barHover: '#173653' },
   tokensDark: { accent: '#a9ccd8', accentSoft: '#17323e' },
-  skin: 'skin.css?v=16dabce064',
+  skin: 'core/skin.css?v=8c95f071aa',
   storage: { prefix: 'alison-hub' },
   modules: ['tables'],
   gate: { scripts: ['firebase-config.js?v=c8a1e8ebb3', 'chassis/gate-store.js'], keyDoc: 'hubs/alison/meta/gate', roles: ['admin', 'team'] },
-  data: ['data/core.js', 'data/crm.js', 'data/content.js', 'data/website.js'],
+  data: ['data/core.js', 'data/shared.js', 'data/content.js', 'data/website.js'],
   dataOptional: [],
-  views: ['views.js', 'crm-store.js', 'crm.js', 'conversations.js', 'clients.js'],
+  views: ['core/topic-pages.js', 'core/crm-store.js', 'core/members.js', 'core/crm.js', 'core/conversations.js', 'core/clients.js'],
   labels: {
     /* the sign-in gate: the only words a signed-out visitor sees, so they live here, not in the bundle */
     gateTitle: 'Alison Taylor · Staff hub',

@@ -26,7 +26,7 @@
 .tmsg.member{align-self:flex-end;background:rgba(0,36,46,.06)}
 .tmsg.member.team{border-color:#125c75}
 .tmsg.assistant{align-self:flex-start}
-.tmsg.alison{align-self:flex-start;background:rgba(201,138,58,.12);border-color:#c98a3a}
+.tmsg.host{align-self:flex-start;background:rgba(201,138,58,.12);border-color:#c98a3a}
 .chip.warn{background:#fff4d6;color:#6b4e00}
 
 /* clients.js */
